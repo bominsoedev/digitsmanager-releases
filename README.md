@@ -6,6 +6,42 @@
 
 ဤ GitHub စာမျက်နှာတွင် သုံးစွဲသူများအတွက် **တရားဝင် installer များ၊ release အသစ်များနှင့် အသုံးပြုနည်းလမ်းညွှန်** ကို ဖော်ပြထားပါတယ်။
 
+## App Screenshots
+
+အောက်ပါပုံများသည် Digits Manager ၏ လက်ရှိ app စာမျက်နှာများကို ပြသထားသော screenshot များဖြစ်ပါတယ်။
+
+### 2D စာရင်းသွင်းခြင်း
+
+![Digits Manager 2D number book](images/workbench-2d.jpg)
+
+### 3D စာရင်းသွင်းခြင်း
+
+![Digits Manager 3D number book](images/workbench-3d.jpg)
+
+### ဘောက်ချာများ
+
+![Digits Manager vouchers](images/vouchers.jpg)
+
+### အစီရင်ခံစာများ
+
+![Digits Manager reports](images/reports.jpg)
+
+### Ledger စာရင်းခွဲခြင်း
+
+![Digits Manager ledger split](images/ledger-split.jpg)
+
+### ဖော်မြူလာလမ်းညွှန်
+
+![Digits Manager formula guide](images/formula-guide.jpg)
+
+### ဖောက်သည်စီမံခန့်ခွဲမှု
+
+![Digits Manager customers](images/customers.jpg)
+
+### Settings
+
+![Digits Manager settings](images/settings.jpg)
+
 ## အဓိကလုပ်ဆောင်ချက်များ
 
 - **2D / 3D စာရင်းသွင်းခြင်း** — ဂဏန်းနှင့် ငွေပမာဏ ရိုက်ထည့်ပြီး စာရင်းကို အလိုအလျောက် ချဲ့ထွင်တွက်ချက်နိုင်ပါတယ်။ R အလဲ၊ အတွဲ၊ အပူး၊ ချန်လှပ်ခြင်း စတဲ့ ဖော်မြူလာများကို ထည့်သွင်းနိုင်ပါတယ်။
