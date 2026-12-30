@@ -82,6 +82,15 @@
 3. Applications မှ app ကိုဖွင့်ပါ။
 4. ဝယ်ယူပြီးနောက် ပေးထားသော username သို့မဟုတ် email နှင့် password ဖြင့် ဝင်ပါ။
 
+> **macOS တွင် App ဖွင့်မရပါက (Gatekeeper / Damaged Notice ဖြေရှင်းနည်း):**
+> macOS တွင် *"Digits Manager is damaged and can't be opened"* သို့မဟုတ် Developer စစ်ဆေးမှုကြောင့် ဖွင့်မရဖြစ်နေပါက **Terminal** ကိုဖွင့်ပြီး အောက်ပါ command ကို copy ကူး၍ Run ပေးပါ —
+>
+> ```sh
+> xattr -cr "/Applications/Digits Manager.app"
+> ```
+>
+> Run ပြီးပါက Applications မှ Digits Manager ကို ပုံမှန်အတိုင်း ပြန်ဖွင့်နိုင်ပါပြီ။
+
 **လုံခြုံရေးသတိပြုရန်:** လက်ရှိ installer များကို developer code-signing certificate ဖြင့် sign မလုပ်ထားပါ။ Windows သို့မဟုတ် macOS က လုံခြုံရေးသတိပေးချက်ပြပါက download လုပ်ထားသည့်ဖိုင်သည် ဤတရားဝင် Release စာမျက်နှာမှဖြစ်ကြောင်း စစ်ဆေးပါ။ မသေချာပါက သတိပေးချက်ကို ကျော်မလုပ်ဘဲ Viber support ကို ဆက်သွယ်ပါ။
 
 ## ပုံမှန်အသုံးပြုပုံ
